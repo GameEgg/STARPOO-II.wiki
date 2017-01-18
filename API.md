@@ -15,24 +15,7 @@
 | maxChargingPower | 최대 차징 에너지 | - |
 | groundRadius     | 경기장 반지름 | 50 |
 
-### # 2. enemyShips : array<ship>
-	ship
-	id				: 함선 id (적 함선과 내함선 상관없이 고유 식별 번호)
-	hp				: 함선 현재 hp
-	x				: 함선의 현재 위치 x 좌표값 
-	y				: 함선의 현재 위치 y 좌표값
-	rot				: 함선이 현재 향하고 있는 각도 (0 ~ 360)
-	rad				: 함선이 현재 향하고 있는 각도 radian 버전 (-pi ~ pi)
-	delay 			: 함선의 남은 딜레이 시간 (초)
-	isCharging 		: 현재 함선이 차징중인 상태인지 (true, false)
-	chargedPower	: 현재까지 함선이 차징한 에너지
-	shootingRot		: 함선의 발사 각도
-	shootingRad		: 함선의 발사 각도(라디안)
-	shootingPower	: 발사 파워(에너지)
-
-
-### # 3. myShips : array<myship>
-myship에선 ship (상대 함선 정보)에서 spd, rotSpd 값을 추가로 제공한다.
+### # 2. myShips : array<myship>
 	myship
 	id				: 함선 id (적 함선과 내함선 상관없이 고유 식별 번호)
 	hp				: 함선 현재 hp
@@ -41,6 +24,23 @@ myship에선 ship (상대 함선 정보)에서 spd, rotSpd 값을 추가로 제�
 	spd				: 현재 함선의 속도
 	rotSpd			: 현재 함선의 회전 속도 (rotaion / second)
 	rot				: 함선이 현재 향하고 있는 각도 (-180 ~ 180)
+	rad				: 함선이 현재 향하고 있는 각도 radian 버전 (-pi ~ pi)
+	delay 			: 함선의 남은 딜레이 시간 (초)
+	isCharging 		: 현재 함선이 차징중인 상태인지 (true, false)
+	chargedPower	: 현재까지 함선이 차징한 에너지
+	shootingRot		: 함선의 발사 각도
+	shootingRad		: 함선의 발사 각도(라디안)
+	shootingPower	: 발사 파워(에너지)
+
+myship에선 ship (상대 함선 정보)에서 spd, rotSpd 값을 추가로 제공한다.
+
+### # 3. enemyShips : array<ship>
+	ship
+	id				: 함선 id (적 함선과 내함선 상관없이 고유 식별 번호)
+	hp				: 함선 현재 hp
+	x				: 함선의 현재 위치 x 좌표값 
+	y				: 함선의 현재 위치 y 좌표값
+	rot				: 함선이 현재 향하고 있는 각도 (0 ~ 360)
 	rad				: 함선이 현재 향하고 있는 각도 radian 버전 (-pi ~ pi)
 	delay 			: 함선의 남은 딜레이 시간 (초)
 	isCharging 		: 현재 함선이 차징중인 상태인지 (true, false)
