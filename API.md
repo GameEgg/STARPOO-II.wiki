@@ -1,10 +1,12 @@
-## Contents
+## 제공하는 변수
 1. [전역 상수](#-global-constants-%EC%A0%84%EC%97%AD-%EC%83%81%EC%88%98%EA%B0%92)
-2. 
-3. 
-4.
+2. [myShips]()
+3. [enemyShips]()
 
-## # global Constants (전역 상수값)
+## 제공하는 함수
+
+
+### # global Constants (전역 상수값)
 | variable         | description              | default value |
 | ---------------- |:-------------------------|:-----:|
 | dt               | time of one frame | - |
