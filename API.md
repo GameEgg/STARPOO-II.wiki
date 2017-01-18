@@ -4,14 +4,14 @@
 3. [enemyShips : array<ship>]()
 
 ### # 1. global Constants (전역 상수값)
-	dt	: time of one frame
-shipMaxHp	: 한 함선이 가지는 HP (5)
-| shipMaxSpeed     | 함선의 최대 속도 | 15 |
-| shipMaxRotSpeed  | 함선의 최대 회전 속도 | 360도 |
-| chargingSpeed    | 차징 스피드 | 1.5f |
-| shootingDelay    | 발사 대기시간 | 2 초 |
-| maxChargingPower | 최대 차징 에너지 | - |
-| groundRadius     | 경기장 반지름 | 50 |
+	dt					: time of one frame
+	shipMaxHp			: 한 함선이 가지는 HP (5)
+	shipMaxSpeed		: 함선의 최대 속도 (15)
+	shipMaxRotSpeed		: 함선의 최대 회전 속도 (360도)
+	chargingSpeed		: 차징 스피드 (1.5f)
+	shootingDelay		: 발사 대기시간 (2 초)
+	maxChargingPower	: 최대 차징 에너지 (5)
+	groundRadius		: 경기장 반지름 (50)
 
 ### # 2. myShips : array<myship>
 	myship
