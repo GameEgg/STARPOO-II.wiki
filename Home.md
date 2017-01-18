@@ -1,3 +1,3 @@
-![STARPOO-II Logo](./Resources/STARPOO-II-Logo.png)
+![STARPOO-II Logo](STARPOO-II-Logo.png)
 
 
