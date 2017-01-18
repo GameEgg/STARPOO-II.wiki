@@ -5,8 +5,8 @@ STARPOO II는 AI 대전 게임입니다. Javascript로 작성한 AI Script를 �
 
 ### # AI Script 작성 가이드
 1. [함선 움직여 보기](튜토리얼 1. 함선 움직여 보기)  
-2. b
-3. c
+2. [적함선에 레이져 발사해보기]()
+3. [단순한 전략을 가진 스크립트 작성해보기]()
 
 ### # [Script 에 제공되는 API](Script API)
 
