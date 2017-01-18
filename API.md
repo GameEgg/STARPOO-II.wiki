@@ -1,12 +1,9 @@
 ## 제공하는 변수
 1. [전역 상수](#-global-constants-%EC%A0%84%EC%97%AD-%EC%83%81%EC%88%98%EA%B0%92)
-2. [myShips]()
-3. [enemyShips]()
+2. [myShips : array<myship>]()
+3. [enemyShips : array<ship>]()
 
-## 제공하는 함수
-
-
-### # global Constants (전역 상수값)
+### # 1. global Constants (전역 상수값)
 | variable         | description              | default value |
 | ---------------- |:-------------------------|:-----:|
 | dt               | time of one frame | - |
@@ -18,13 +15,7 @@
 | maxChargingPower | 최대 차징 에너지 | - |
 | groundRadius     | 경기장 반지름 | 50 |
 
-
-제공하는 변수
-1. enemyShips : array<ship>
-2. myShips : array<myship>
-
-변수 설명
-enemyShips : array<ship>
+### # 2. enemyShips : array<ship>
 	ship
 	id				: 함선 id (적 함선과 내함선 상관없이 고유 식별 번호)
 	hp				: 함선 현재 hp
@@ -40,7 +31,7 @@ enemyShips : array<ship>
 	shootingPower	: 발사 파워(에너지)
 
 
-myShips : array<myship>
+### # 3. myShips : array<myship>
 myship에선 ship (상대 함선 정보)에서 spd, rotSpd 값을 추가로 제공한다.
 	myship
 	id				: 함선 id (적 함선과 내함선 상관없이 고유 식별 번호)
@@ -58,15 +49,16 @@ myship에선 ship (상대 함선 정보)에서 spd, rotSpd 값을 추가로 제�
 	shootingRad		: 함선의 발사 각도(라디안)
 	shootingPower	: 발사 파워(에너지)
 
-제공하는 function
+
+## 제공하는 함수
 1. shoot() <- 레이져 발사, 현재 함선이 보고있는 방향(즉, 정면)으로 발사 각도가 고정된다.
 2. setSpeed(number) : 배의 전진속력(0 ~ shipMaxSpeed)
 3. setRotSpeed(number) : 회전속도(-shipMaxRotSpeed ~ shipMaxRotSpeed)
-회전속도가 양수면 오른쪽으로 돌고, 음수면 왼쪽으로 돈다.
-example : 만약 현재 함선을 90도 돌리고 싶다면
-setRotSpeed 값을 maxRotSpeed로 설정하였다면,
-걸리는 시간은 (90/MaxRotSpeed)/dt 이다.
-즉 rotation speed는 1초동안 꺾을 수 있는 각도를 의미한다.
+회전속도가 양수면 오른쪽으로 돌고, 음수면 왼쪽으로 돈다.  
+example : 만약 현재 함선을 90도 돌리고 싶다면  
+setRotSpeed 값을 maxRotSpeed로 설정하였다면,  
+걸리는 시간은 (90/MaxRotSpeed)/dt 이다.  
+즉 rotation speed는 1초동안 꺾을 수 있는 각도를 의미한다.  
 
 4. polarFrom(center,target) -> rot, r
 : center(예를들면 현재 자기 자신 함선) 으로 부터 거리 및 각도를 반환해 주는 함수
