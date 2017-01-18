@@ -4,10 +4,8 @@
 3. [enemyShips : array<ship>]()
 
 ### # 1. global Constants (전역 상수값)
-| variable         | description              | default value |
-| ---------------- |:-------------------------|:-----:|
-| dt               | time of one frame | - |
-| shipMaxHp        | 한 함선이 가지는 HP | 5 |
+	dt	: time of one frame
+shipMaxHp	: 한 함선이 가지는 HP (5)
 | shipMaxSpeed     | 함선의 최대 속도 | 15 |
 | shipMaxRotSpeed  | 함선의 최대 회전 속도 | 360도 |
 | chargingSpeed    | 차징 스피드 | 1.5f |
@@ -35,17 +33,17 @@
 
 ### # 3. enemyShips : array<ship>
 	ship
-	id		: 함선 id (적 함선과 내함선 상관없이 고유 식별 번호)
-	hp		: 함선 현재 hp
-	x		: 함선의 현재 위치 x 좌표값 
-	y		: 함선의 현재 위치 y 좌표값
-	rot		: 함선이 현재 향하고 있는 각도 (0 ~ 360)
-	rad		: 함선이 현재 향하고 있는 각도 radian 버전 (-pi ~ pi)
-	delay 		: 함선의 남은 딜레이 시간 (초)
-	isCharging 	: 현재 함선이 차징중인 상태인지 (true, false)
+	id				: 함선 id (적 함선과 내함선 상관없이 고유 식별 번호)
+	hp				: 함선 현재 hp
+	x				: 함선의 현재 위치 x 좌표값 
+	y				: 함선의 현재 위치 y 좌표값
+	rot				: 함선이 현재 향하고 있는 각도 (0 ~ 360)
+	rad				: 함선이 현재 향하고 있는 각도 radian 버전 (-pi ~ pi)
+	delay 			: 함선의 남은 딜레이 시간 (초)
+	isCharging 		: 현재 함선이 차징중인 상태인지 (true, false)
 	chargedPower	: 현재까지 함선이 차징한 에너지
-	shootingRot	: 함선의 발사 각도
-	shootingRad	: 함선의 발사 각도(라디안)
+	shootingRot		: 함선의 발사 각도
+	shootingRad		: 함선의 발사 각도(라디안)
 	shootingPower	: 발사 파워(에너지)
 
 
