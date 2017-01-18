@@ -5,16 +5,16 @@ STARPOO의 좌표계는 극좌표입니다.
 x축의 음의 방향(왼쪽)이 180도, y축의 음의 방향(아래쪽)이 270도 입니다.
 
 ## # global Constants (전역 상수값)
-| variable         | description              | default value | ... |
-| ---------------- |:-------------------------|:-----:|:------------|
-| dt               | time of one frame | - |      -      |
-| shipMaxHp        | 한 함선이 가지는 HP | 5 | - |
-| shipMaxSpeed     | 함선의 최대 속도 | 15 | 즉 1초동안 15만큼 움직인다는 의미 |
-| shipMaxRotSpeed  | 함선의 최대 회전 속도 | 360도 | - |
-| chargingSpeed    | 차징 스피드 | 1.5f | 예, shoot(5)로 발사시, 차징부터 발사까지 걸리는 시간 = (5.0 / 1.5) 초 |
-| shootingDelay    | 발사 대기시간 | 2 초 | 발사 이후 잠시동안 차징을 하지못하고 기다리는 시간 |
-| maxChargingPower | 최대 차징 에너지 | - | 차징 값 만큼 상대 함선에 딜이 들어감 |
-| groundRadius     | 경기장 반지름 | 50 | - |
+| variable         | description              | default value |
+| ---------------- |:-------------------------|:-----:|
+| dt               | time of one frame | - |
+| shipMaxHp        | 한 함선이 가지는 HP | 5 |
+| shipMaxSpeed     | 함선의 최대 속도 | 15 |
+| shipMaxRotSpeed  | 함선의 최대 회전 속도 | 360도 |
+| chargingSpeed    | 차징 스피드 | 1.5f |
+| shootingDelay    | 발사 대기시간 | 2 초 |
+| maxChargingPower | 최대 차징 에너지 | - |
+| groundRadius     | 경기장 반지름 | 50 |
 
 
 제공하는 변수
