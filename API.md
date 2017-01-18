@@ -32,7 +32,6 @@
 	shootingRad		: 함선의 발사 각도(라디안)
 	shootingPower	: 발사 파워(에너지)
 
-myship에선 ship (상대 함선 정보)에서 spd, rotSpd 값을 추가로 제공한다.
 
 ### # 3. enemyShips : array<ship>
 	ship
