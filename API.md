@@ -1,5 +1,5 @@
 ## Contents
-1. [상수값](#global Constants)
+1. [전역 상수](#-global-constants-%EC%A0%84%EC%97%AD-%EC%83%81%EC%88%98%EA%B0%92)
 2. 
 3. 
 4.
