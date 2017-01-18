@@ -1,1 +1,2 @@
-Welcome to the STARPOO-II wiki!
+![STARPOO-II Logo](/Resources/STARPOO-II Logo.png)
+
