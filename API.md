@@ -48,23 +48,23 @@
 
 
 ## 제공하는 함수
-	1. shoot() <- 레이져 발사, 현재 함선이 보고있는 방향(즉, 정면)으로 발사 각도가 고정된다.
-	2. setSpeed(number) : 배의 전진속력(0 ~ shipMaxSpeed)
-	3. setRotSpeed(number) : 회전속도(-shipMaxRotSpeed ~ shipMaxRotSpeed) 회전속도가 양수면 오른쪽으로 돌고, 음수면 왼쪽으	로 돈다. 
-	example : 만약 현재 함선을 90도 돌리고 싶다면 setRotSpeed 값을 maxRotSpeed로 설정하였다면, 걸리는 시간은 (90/MaxRotSpeed)/dt 이다. 즉 rotation speed는 1초동안 꺾을 수 있는 각도를 의미한다.  
+1. 함선에 대한 함수
+2. 기타 제공되는 함수
 
-4. polarFrom(center,target) -> rot, r
+### # 1. 함선에 대한 함수
+1. `shoot()`		: 레이져 발사, 현재 함선이 보고있는 방향(즉, 정면)으로 발사 각도가 고정된다.
+2. `setSpeed(number)`	: 배의 전진속력(0 ~ shipMaxSpeed)
+3. `setRotSpeed(number)`	: 회전속도(-shipMaxRotSpeed ~ shipMaxRotSpeed) 회전속도가 양수면 오른쪽으로 돌고, 음수면 왼쪽으로 돈다. 	(example) 만약 현재 함선을 90도 돌리고 싶다면 setRotSpeed 값을 maxRotSpeed로 설정하였다면, 걸리는 시간은 (90/MaxRotSpeed)/dt 이다. 즉 rotation speed는 1초동안 꺾을 수 있는 각도를 의미한다.  
+4. `polarFrom(center,target) -> rot, r`
 : center(예를들면 현재 자기 자신 함선) 으로 부터 거리 및 각도를 반환해 주는 함수
-
-5. polar(target) -> rot, r
+5. `polar(target) -> rot, r`
 : 경기장의 중심(0,0)으로 부터 거리 및 각도를 반환해주는 함수
 
-
-추가적으로 제공하는 functions..
-cos(double degree) : 
-sin(double degree) : 
-d2r(double degree) : degree to radian conversion
-r2d(double radian) : radian to degree conversion
-dist(ship1, ship2) : ship1 과 ship2 간의 거리를 
-log(string log) : log 문자열 console에 print
+### # 2. 기타 제공되는 함수
+1. `cos(double degree)` : 
+2. `sin(double degree)` : 
+3. `d2r(double degree)` : degree to radian conversion
+4. `r2d(double radian)` : radian to degree conversion
+5. `dist(ship1, ship2)` : ship1 과 ship2 간의 거리를 
+6. `log(string log)` : log 문자열 console에 print
 
