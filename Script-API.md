@@ -7,7 +7,7 @@
 	dt					: delta time of one frame
 	shipMaxHp			: 한 함선이 가지는 HP (5)
 	shipMaxSpeed		: 함선의 최대 속도 (300)
-	shipMaxRotSpeed		: 함선의 최대 회전 속도 (360도)
+	shipMaxRotSpeed		: 함선의 최대 회전 속도 (360 degree)
 	chargingSpeed		: 차징 스피드 (1.5f)
 	shootingDelay		: 발사 대기시간 (2 초)
 	maxChargingPower	: 최대 차징 에너지 (5)
