@@ -52,7 +52,7 @@
 2. [기타 제공되는 함수](#-2-%EA%B8%B0%ED%83%80-%EC%A0%9C%EA%B3%B5%EB%90%98%EB%8A%94-%ED%95%A8%EC%88%98)
 
 ### # 1. 함선에 대한 함수
-1. `shoot(number)`	: 인자로 충전량을 입력하며, 충전량/chargingSpeed 만큼의 시간 이후에, shoot 함수를 실행할 당시 함선이 보고있던 방향으로 레이저를 발사한다. 레이저는 아군/적군을 구분하지 않고 배에 부딪히면 충전량만큼의 데미지를 주고 소멸한다. 레이저를 발사한 이후에는 shootingDelay 만큼의 시간(초) 동안 shoot 함수를 호출해도 아무 일도 일어나지 않는다.
+1. `shoot(number)`	: 인자로 충전량을 입력하며, 충전량/chargingSpeed 만큼의 시간 이후에, shoot 함수를 실행할 당시 함선이 보고있던 방향으로 레이저를 발사한다. 레이저는 아군/적군을 구분하지 않고 배에 부딪히면 충전량만큼의 데미지를 주고 소멸한다. 레이저를 충전중이거나, 레이저를 발사한 이후 shootingDelay 만큼의 시간(초) 동안은 shoot 함수를 호출해도 아무 일도 일어나지 않는다.
 2. `setSpeed(number)`	: 배의 전진속력(0 ~ shipMaxSpeed)
 3. `setRotSpeed(number)`	: 배의 회전속도(-shipMaxRotSpeed ~ shipMaxRotSpeed)를 설정한다. 회전속도가 양수면 반시계 방향으로 돌고, 음수면 시계방향으로 돈다. 	(example) 만약 setRotSpeed(90)을 호출하였다면, 1초 후에 함선은 반시계방향으로 90도 회전한 상태가 된다.  
 4. `polarFrom({x,y,rot},{x,y}) -> rot, r`
