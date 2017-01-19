@@ -13,8 +13,8 @@
 	maxChargingPower	: 최대 차징 에너지 (5)
 	groundRadius		: 경기장 반지름 (1200)
 
-### # 2. myShips : array<myship>
-	myship
+### # 2. myShips : array<myShip>
+	myShip
 	id				: 함선 id (적 함선과 내함선 상관없이 고유 식별 번호)
 	hp				: 함선 현재 hp
 	x				: 함선의 현재 위치 x 좌표값 
