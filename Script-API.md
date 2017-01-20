@@ -29,6 +29,7 @@
 	shootingRot		: 함선의 발사 각도
 	shootingRad		: 함선의 발사 각도(라디안)
 	shootingPower	: 발사 파워(에너지)
+	isDetected	: 적에게 발각됨(boolean)
 
 
 ### # 3. enemyShips : array<ship>
