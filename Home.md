@@ -19,7 +19,7 @@ STARPOO II는 AI 대전 게임입니다. Javascript로 작성한 AI Script를 �
 
 ![게임 실행 방법](https://github.com/GameEgg/STARPOO-II/blob/master/Resources/%ED%8F%B4%EB%8D%94.PNG)
 
-* Script 폴더에 있는 js 파일들이 인공지능입니다. refresh 버튼으로 갱신 가능합니다.
+* Script 폴더에 있는 js 파일들이 인공지능입니다. 인게임의 refresh 버튼을 통해, 게임을 종료하지 않고 스크립트를 갱신할 수 있습니다.
 
 
 
