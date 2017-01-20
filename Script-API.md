@@ -4,6 +4,10 @@
 3. [enemyShips : array<ship>](#-3-enemyships--array)
 
 ### # 1. global Constants (전역 상수값)
+****
+
+<주의 : 상수의 수치는 참고용으로만 사용하고, 하드 코딩하지 마세요! 실제 인게임 수치와 다를 수 있으니 상수명을 사용하세요!>
+
 	dt					: delta time of one frame
 	shipMaxHp			: 한 함선이 가지는 HP (5)
 	shipMaxSpeed		: 함선의 최대 속도 (300)
