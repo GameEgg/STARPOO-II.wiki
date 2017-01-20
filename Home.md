@@ -13,13 +13,13 @@ STARPOO II는 AI 대전 게임입니다. Javascript로 작성한 AI Script를 �
 
 
 ## # STARPOO II 실행 방법
-1. 먼저 최신 release를 받는다. [https://github.com/GameEgg/STARPOO-II/releases](https://github.com/GameEgg/STARPOO-II/releases)  
-2. 압축을 푼뒤 실행파일이 있는 경로에 Script 폴더가 있는지 확인한다. 
-3. Script 폴더에 자신이 작성한 javascript를 넣은뒤 게임을 실행한다. 
+1. 먼저 최신 release를 받습니다. [https://github.com/GameEgg/STARPOO-II/releases](https://github.com/GameEgg/STARPOO-II/releases)  
+2. 압축을 푼 뒤 실행파일이 있는 경로에 Script 폴더가 있는지 확인합니다. 
+3. 게임을 더블클릭해 실행합니다.
 
 ![게임 실행 방법](https://github.com/GameEgg/STARPOO-II/blob/master/Resources/%ED%8F%B4%EB%8D%94.PNG)
 
-* 또는 게임안에 스크립트 리스트 refresh 버튼을 누르면 최신 버전을 갱신한다.
+* Script 폴더에 있는 js 파일들이 인공지능입니다. refresh 버튼으로 갱신 가능합니다.
 
 
 
