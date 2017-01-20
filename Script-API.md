@@ -32,7 +32,7 @@
 	chargedPower	: 현재까지 함선이 차징한 에너지
 	shootingRot		: 함선의 발사 각도
 	shootingRad		: 함선의 발사 각도(라디안)
-	shootingPower	: 발사 파워(에너지)
+	shootingPower	: 지금 차징중인 레이저의 파워
 	isDetected		: 적에게 발각됨(boolean)
 
 
