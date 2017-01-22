@@ -13,7 +13,7 @@
 	shipMaxSpeed		: 함선의 최대 속도 (300)
 	shipMaxRotSpeed		: 함선의 최대 회전 속도 (360 degree)
 	chargingSpeed		: 차징 스피드 (1.5)
-	shootingDelay		: 발사 대기시간 (2s)
+	shootingDelay		: 발사 대기시간 (0.8s)
 	maxChargingPower	: 최대 차징 에너지 (5)
 	groundRadius		: 경기장 반지름 (1200)
 
