@@ -19,37 +19,37 @@
 
 ### # 2. myShips : array<myShip>
 	myShip
-	id				: 함선 id (적 함선과 내함선 상관없이 고유 식별 번호)
-	hp				: 함선 현재 hp
-	x				: 함선의 현재 위치 x 좌표값 
-	y				: 함선의 현재 위치 y 좌표값
-	spd				: 현재 함선의 속도
+	id			: 함선 id (적 함선과 내함선 상관없이 고유 식별 번호)
+	hp			: 함선 현재 hp
+	x			: 함선의 현재 위치 x 좌표값 
+	y			: 함선의 현재 위치 y 좌표값
+	spd			: 현재 함선의 속도
 	rotSpd			: 현재 함선의 회전 속도 (degree/s)
-	rot				: 함선이 현재 향하고 있는 각도 (-180 ~ 180)
-	rad				: 함선이 현재 향하고 있는 각도 radian 버전 (-pi ~ pi)
+	rot			: 함선이 현재 향하고 있는 각도 (-180 ~ 180)
+	rad			: 함선이 현재 향하고 있는 각도 radian 버전 (-pi ~ pi)
 	delay 			: 함선의 남은 딜레이 시간 (초)
 	isCharging 		: 현재 함선이 차징중인 상태인지 (true, false)
-	chargedPower	: 현재까지 함선이 차징한 에너지
+	chargedPower		: 현재까지 함선이 차징한 에너지
 	shootingRot		: 함선의 발사 각도
 	shootingRad		: 함선의 발사 각도(라디안)
-	shootingPower	: 지금 차징중인 레이저의 파워
+	shootingPower		: 지금 차징중인 레이저의 파워
 	isDetected		: 적에게 발각됨(boolean)
 
 
 ### # 3. enemyShips : array<ship>
 	ship
-	id				: 함선 id (적 함선과 내함선 상관없이 고유 식별 번호)
-	hp				: 함선 현재 hp
-	x				: 함선의 현재 위치 x 좌표값 
-	y				: 함선의 현재 위치 y 좌표값
-	rot				: 함선이 현재 향하고 있는 각도 (-180 ~ 180)
-	rad				: 함선이 현재 향하고 있는 각도 radian 버전 (-pi ~ pi)
+	id			: 함선 id (적 함선과 내함선 상관없이 고유 식별 번호)
+	hp			: 함선 현재 hp
+	x			: 함선의 현재 위치 x 좌표값 
+	y			: 함선의 현재 위치 y 좌표값
+	rot			: 함선이 현재 향하고 있는 각도 (-180 ~ 180)
+	rad			: 함선이 현재 향하고 있는 각도 radian 버전 (-pi ~ pi)
 	delay 			: 함선의 남은 딜레이 시간 (초)
 	isCharging 		: 현재 함선이 차징중인 상태인지 (true, false)
-	chargedPower	: 현재까지 함선이 차징한 에너지
+	chargedPower		: 현재까지 함선이 차징한 에너지
 	shootingRot		: 함선의 발사 각도
 	shootingRad		: 함선의 발사 각도(라디안)
-	shootingPower	: 발사 파워(에너지)
+	shootingPower		: 발사 파워(에너지)
 
 
 ## 제공하는 함수
