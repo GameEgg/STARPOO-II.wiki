@@ -29,5 +29,5 @@ STARPOO II는 AI 대전 게임입니다. Javascript로 작성한 AI Script를 �
 * [튜토리얼 2. 적 함선에 레이저 발사해보기 (1)](https://github.com/GameEgg/STARPOO-II/wiki/%ED%8A%9C%ED%86%A0%EB%A6%AC%EC%96%BC-2.-%EC%A0%81-%ED%95%A8%EC%84%A0%EC%97%90-%EB%A0%88%EC%9D%B4%EC%A0%80-%EB%B0%9C%EC%82%AC%ED%95%B4%EB%B3%B4%EA%B8%B0-(1))  
 * [튜토리얼 2. 적 함선에 레이저 발사해보기 (2)](https://github.com/GameEgg/STARPOO-II/wiki/%ED%8A%9C%ED%86%A0%EB%A6%AC%EC%96%BC-2.-%EC%A0%81-%ED%95%A8%EC%84%A0%EC%97%90-%EB%A0%88%EC%9D%B4%EC%A0%80-%EB%B0%9C%EC%82%AC%ED%95%B4%EB%B3%B4%EA%B8%B0-(2))  
 
-## # [Script 에 제공되는 API](Script API)
+## # [Script 에 제공되는 API](https://github.com/GameEgg/STARPOO-II/wiki/Script-API)
 
