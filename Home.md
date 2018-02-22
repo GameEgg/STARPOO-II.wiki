@@ -1,7 +1,7 @@
 ![logo](https://github.com/GameEgg/STARPOO-II/blob/master/Resources/STARPOO-II-Logo.PNG)
 
 ## # STARPOO II 소개
-한양대학교 게임개발 동아리 OOPARTS 5기 백종원/임경모가 팀으로 개발한 AI 대전 게임입니다.
+게임개발 동아리 OOPARTS 5기 백종원/임경모가 팀으로 개발한 AI 대전 게임입니다.
 
 STARPOO 라는 게임 이름 역시 동아리 이름 OOPARTS 에서 따온 것이죠! (와! 정말 유익한 정보입니다)
 
