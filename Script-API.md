@@ -3,7 +3,7 @@
 2. [myShips : array<myship>](#-2-myships--array)
 3. [enemyShips : array<ship>](#-3-enemyships--array)
 
-### # 1. global Constants (전역 상수값)
+### # 1. Global constants (전역 상수값)
 ****
 
 <주의 : 상수의 수치는 참고용으로만 사용하고, 하드 코딩하지 마세요! 게임 버전이 올라감에 따라 실제 인게임 수치가 문서에 적힌 값과 달라질 수 있습니다! 상수명을 사용해주세요.>
