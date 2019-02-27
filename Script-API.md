@@ -10,12 +10,12 @@
 
 	dt			: 이전 update와 지금 update 사이의 시간 간격
 	shipMaxHp		: 한 함선이 가지는 HP (5)
-	shipMaxSpeed		: 함선의 최대 속도 (300)
-	shipMaxRotSpeed		: 함선의 최대 회전 속도 (360 degree)
-	chargingSpeed		: 차징 스피드 (1.5)
-	shootingDelay		: 발사 대기시간 (0.8)
+	shipMaxSpeed		: 함선의 최대 속도 (300m/s)
+	shipMaxRotSpeed		: 함선의 최대 회전 속도 (360 degree/s)
+	chargingSpeed		: 차징 스피드 (1.5/s)
+	shootingDelay		: 발사 대기시간 (0.8/s)
 	maxChargingPower	: 최대 차징 에너지 (5)
-	groundRadius		: 경기장 반지름 (1200)
+	groundRadius		: 경기장 반지름 (1200m)
 
 ### # 2. myShips : array<myShip>
 	myShip
