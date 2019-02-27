@@ -1,4 +1,4 @@
-## 제공하는 변수
+## 제공하는 값
 1. [전역 상수](#-1-global-constants-%EC%A0%84%EC%97%AD-%EC%83%81%EC%88%98%EA%B0%92)
 2. [myShips : array<myship>](#-2-myships--array)
 3. [enemyShips : array<ship>](#-3-enemyships--array)
