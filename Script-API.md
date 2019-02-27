@@ -1,3 +1,5 @@
+<주의 : 자바스크립트의 Math.random 대신 제공해주는 random을 사용해주세요. 그래야 일정한 결과가 보장됩니다.>
+
 ## 제공하는 값
 1. [전역 상수](#-1-global-constants-%EC%A0%84%EC%97%AD-%EC%83%81%EC%88%98%EA%B0%92)
 2. [myShips : array<myship>](#-2-myships--array)
